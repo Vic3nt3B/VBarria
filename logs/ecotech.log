@@ -1,0 +1,110 @@
+2026-12-01 21:37:30,614 | WARNING | Inicio de sesión fallido para: vicente (fallo 1)
+2026-12-01 21:37:59,175 | INFO | Usuario registrado: vicente
+2026-12-01 21:38:13,158 | INFO | Inicio de sesión correcto: vicente
+2026-12-02 00:12:11,209 | INFO | Inicio de sesión correcto: vicente
+2026-12-02 00:20:29,387 | INFO | Inicio de sesión correcto: vicente
+2026-12-02 19:18:41,029 | WARNING | Inicio de sesión fallido para: vicente (fallo 1)
+2026-12-02 19:18:59,947 | WARNING | Inicio de sesión fallido para: vicente (fallo 2)
+2026-12-02 19:19:11,648 | INFO | Inicio de sesión correcto: vicente
+2026-12-02 21:20:31,636 | INFO | Inicio de sesión correcto: vicente
+2026-12-02 23:02:02,602 | WARNING | Inicio de sesión fallido para: vicete (fallo 1)
+2026-12-02 23:02:16,816 | WARNING | Inicio de sesión fallido para: vicente (fallo 2)
+2026-12-02 23:02:49,288 | INFO | Inicio de sesión correcto: vicente
+2026-12-02 23:04:20,277 | INFO | Inicio de sesión correcto: vicente
+2026-12-02 23:05:41,918 | ERROR | Error inesperado en el menú principal: UnboundLocalError
+Traceback (most recent call last):
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\main.py", line 128, in menu_principal
+    imprimir_historial(repo.listar())
+                       ~~~~~~~~~~~^^
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\models\repositorio.py", line 94, in listar
+    filas = self._leer(sql + " ORDER BY id_consulta DESC", binds,
+                       ^^^
+UnboundLocalError: cannot access local variable 'sql' where it is not associated with a value
+2026-12-02 23:05:48,680 | ERROR | Error inesperado en el menú principal: UnboundLocalError
+Traceback (most recent call last):
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\main.py", line 128, in menu_principal
+    imprimir_historial(repo.listar())
+                       ~~~~~~~~~~~^^
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\models\repositorio.py", line 94, in listar
+    filas = self._leer(sql + " ORDER BY id_consulta DESC", binds,
+                       ^^^
+UnboundLocalError: cannot access local variable 'sql' where it is not associated with a value
+2026-12-02 23:05:58,079 | ERROR | Error inesperado en el menú principal: UnboundLocalError
+Traceback (most recent call last):
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\main.py", line 131, in menu_principal
+    imprimir_historial(repo.listar(validar_indicador(pedir(f"Indicador ({_LISTA_IND}): "))))
+                       ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\models\repositorio.py", line 92, in listar
+    sql += " WHERE codigo_indicador = :codigo"
+    ^^^
+UnboundLocalError: cannot access local variable 'sql' where it is not associated with a value
+2026-12-02 23:24:24,059 | INFO | Inicio de sesión correcto: vicente
+2026-12-02 23:24:37,194 | ERROR | Error inesperado en el menú principal: UnboundLocalError
+Traceback (most recent call last):
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\main.py", line 131, in menu_principal
+    imprimir_historial(repo.listar(validar_indicador(pedir(f"Indicador ({_LISTA_IND}): "))))
+                       ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\models\repositorio.py", line 92, in listar
+    sql += " WHERE codigo_indicador = :codigo"
+    ^^^
+UnboundLocalError: cannot access local variable 'sql' where it is not associated with a value
+2026-12-02 23:24:41,897 | ERROR | Error inesperado en el menú principal: UnboundLocalError
+Traceback (most recent call last):
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\main.py", line 128, in menu_principal
+    imprimir_historial(repo.listar())
+                       ~~~~~~~~~~~^^
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\models\repositorio.py", line 94, in listar
+    filas = self._leer(sql + " ORDER BY id_consulta DESC", binds,
+                       ^^^
+UnboundLocalError: cannot access local variable 'sql' where it is not associated with a value
+2026-12-03 08:34:57,427 | INFO | Inicio de sesión correcto: vicente
+2026-12-03 08:35:39,402 | ERROR | Error inesperado en el menú principal: UnboundLocalError
+Traceback (most recent call last):
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\main.py", line 128, in menu_principal
+    imprimir_historial(repo.listar())
+                       ~~~~~~~~~~~^^
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\models\repositorio.py", line 94, in listar
+    filas = self._leer(sql + " ORDER BY id_consulta DESC", binds,
+                       ^^^
+UnboundLocalError: cannot access local variable 'sql' where it is not associated with a value
+2026-12-03 08:35:46,177 | ERROR | Error inesperado en el menú principal: UnboundLocalError
+Traceback (most recent call last):
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\main.py", line 131, in menu_principal
+    imprimir_historial(repo.listar(validar_indicador(pedir(f"Indicador ({_LISTA_IND}): "))))
+                       ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\models\repositorio.py", line 92, in listar
+    sql += " WHERE codigo_indicador = :codigo"
+    ^^^
+UnboundLocalError: cannot access local variable 'sql' where it is not associated with a value
+2026-12-03 08:35:53,785 | ERROR | Error inesperado en el menú principal: UnboundLocalError
+Traceback (most recent call last):
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\main.py", line 131, in menu_principal
+    imprimir_historial(repo.listar(validar_indicador(pedir(f"Indicador ({_LISTA_IND}): "))))
+                       ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\models\repositorio.py", line 92, in listar
+    sql += " WHERE codigo_indicador = :codigo"
+    ^^^
+UnboundLocalError: cannot access local variable 'sql' where it is not associated with a value
+2026-12-03 08:49:50,116 | INFO | Inicio de sesión correcto: vicente
+2026-12-03 09:25:57,297 | WARNING | Inicio de sesión fallido para: vicente (fallo 1)
+2026-12-03 09:26:07,649 | INFO | Inicio de sesión correcto: vicente
+2026-12-03 09:26:30,463 | ERROR | Error inesperado en el menú principal: UnboundLocalError
+Traceback (most recent call last):
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\main.py", line 121, in menu_principal
+    imprimir_historial(repo.listar())
+                       ~~~~~~~~~~~^^
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\models\repositorio.py", line 87, in listar
+    filas = self._leer(sql + " ORDER BY id_consulta DESC", binds,
+                       ^^^
+UnboundLocalError: cannot access local variable 'sql' where it is not associated with a value
+2026-12-03 09:26:36,840 | ERROR | Error inesperado en el menú principal: UnboundLocalError
+Traceback (most recent call last):
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\main.py", line 124, in menu_principal
+    imprimir_historial(repo.listar(validar_indicador(pedir(f"Indicador ({_LISTA_IND}): "))))
+                       ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vicho\Desktop\Segundo_Semestre\Programacion_orientada_a_objetos\evaluacion 3\VBarria\models\repositorio.py", line 85, in listar
+    sql += " WHERE codigo_indicador = :codigo"
+    ^^^
+UnboundLocalError: cannot access local variable 'sql' where it is not associated with a value
+2026-12-03 09:36:27,709 | INFO | Usuario registrado: pulento
+2026-12-03 09:37:06,833 | INFO | Inicio de sesión correcto: pulento
